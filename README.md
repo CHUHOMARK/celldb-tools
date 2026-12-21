@@ -31,7 +31,7 @@ node coverage.js
 node client.js list
 node client.js search_cells MB31
 node client.js search_cells CB75
-node client.js compare_cells eve-mb31 rept-cb75
+node client.js compare_cells eve-mb31 rept-battero-cb75-314ah
 node client.js datasheet_coverage
 ```
 
