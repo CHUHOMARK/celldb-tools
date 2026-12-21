@@ -1,0 +1,18 @@
+{
+  "name": "celldb-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CellDB public battery cell research tools and MCP examples",
+  "scripts": {
+    "test": "node --test",
+    "start": "node client.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "capturedAt": "2026-12-21T10:56:31.921Z",
+  "brands": 82,
+  "models": 493,
+  "documents": 519,
+  "covered": 485,
+  "multiple": 31,
+  "versions": 377,
+  "manufacturerPdf": 31,
+  "chemistry": {
+    "LFP": 310,
+    "Li-ion": 88,
+    "Sodium-ion": 39,
+    "NMC": 31,
+    "Unknown": 22,
+    "LTO": 2,
+    "Alkaline": 1
+  },
+  "formats": {
+    "prismatic": 315,
+    "cylindrical": 152,
+    "pouch": 11,
+    "blade": 11,
+    "Unknown": 4
+  },
+  "languages": {
+    "zh-en": 317,
+    "zh": 108,
+    "en": 94
+  },
+  "capacityAh": {
+    "100–<300": 188,
+    "10–<100": 176,
+    "<10": 90,
+    "≥300": 37,
+    "Unknown": 2
+  }
+}
